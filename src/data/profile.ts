@@ -14,7 +14,7 @@ export const profile = {
   name: "Alejo Ledesma",
   role: "Desarrollador de Software",
   title: "Analista de Sistemas",
-  bio: "Construyo software claro, escalable y bien pensado. Me interesa el punto donde la arquitectura se encuentra con el detalle: productos simples de usar y sólidos por dentro.",
+  bio: "Tengo experiencia en el desarrollo de proyectos de alto impacto y un especial interés en la intersección entre tecnología y negocio. Me enfoco en la arquitectura de software y en la construcción de soluciones eficientes y escalables. Cuento con experiencia en AWS y aprovecho el potencial de la inteligencia artificial y la programación agéntica para optimizar los procesos de desarrollo.",
 }
 
 export const tags: Tag[] = [
@@ -33,6 +33,6 @@ export const contact = {
 
 // Textos del banner de contacto
 export const contactCta = {
-  title: "¿Tenés un proyecto en mente?",
+  title: "Tenés alguna idea en mente?",
   action: "Escribime",
 }
